@@ -14,6 +14,7 @@ First of all, thank you very much for your interest in contributing to BCD! We'r
 1. [Opening pull requests](#opening-pull-requests)
    1. [Optional: Generating data using the mdn-bcd-collector project](#optional-generating-data-using-the-mdn-bcd-collector-project)
    1. [Optional: Generating data by mirroring](#optional-generating-data-by-mirroring)
+1. [Using AI tools](#using-ai-tools)
 1. [Getting help](#getting-help)
 
 ## Before you begin
@@ -129,6 +130,10 @@ If the feature you're interested in is an API, CSS or JavaScript feature, you ca
 Many browsers within BCD can be derived from other browsers given they share the same engine, for example Opera derives from Chrome, and Firefox Android derives from Firefox. To help cut down time working on copying values between browsers, contributors may specify a special value in the data to automatically mirror the data from their upstream counterparts. See the [schema documentation](../schemas/compat-data-schema.md#mirroring-data) for more info.
 
 Note: originally, this functionality used to be provided as an executable script. However, because the script had to be run manually, this meant that mirrored data would become stale rapidly. It was proposed in [#15083](https://github.com/mdn/browser-compat-data/issues/15083) to move the mirroring into a build step to reduce maintenance time.
+
+## Using AI tools
+
+You may use AI tools, but you are responsible for your PR and must be able to explain every change in your own words. Disclose tool use in the first line of the PR Summary, back every changed value with evidence a reviewer can check, and keep descriptions short. See [`AGENTS.md`](../AGENTS.md) for the full rules, which apply to people as well as agents.
 
 ## Getting help
 
